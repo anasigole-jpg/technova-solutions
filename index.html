@@ -14,11 +14,11 @@
 
     <!-- Seção 1: Cabeçalho e Navegação Principal -->
     <header>
-        <div class="container">
-            <a href="#topo" aria-label="Página inicial da TechNova Solutions">
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                    <rect width="32" height="32" rx="8" fill="#0F172A" />
-                    <path d="M9 11H23M16 11V22" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" />
+        <div class="container header-conteudo">
+            <a href="#topo" class="logo" aria-label="Página inicial da TechNova Solutions">
+                <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                        d="M12 2L2 7l10 5 10-5-10-5zm0 7.5L4.5 6 12 2.5 19.5 6 12 9.5zm0 3.5l-8-4v4l8 4 8-4v-4l-8 4zm0 5l-8-4v4l8 4 8-4v-4l-8 4z" />
                 </svg>
                 <strong>TechNova Solutions</strong>
             </a>
@@ -40,58 +40,60 @@
         <section id="inicio" class="hero">
             <div class="container">
                 <h1>Inovação em Cloud, Inteligência Artificial e Cibersegurança para escalar o seu negócio</h1>
-                <p>A TechNova Solutions impulsiona empresas brasileiras com infraestrutura em nuvem resiliente,
+                <p class="hero-subtitulo">A TechNova Solutions impulsiona empresas brasileiras com infraestrutura em
+                    nuvem resiliente,
                     automação inteligente e proteção avançada contra ameaças digitais.</p>
                 <a href="#contato" class="btn-cta">Solicitar Consultoria Gratuita</a>
 
-                <div class="destaques-galeria">
-                    <figure>
-                        <img src="assets/img/destaque-cloud.webp"
-                            alt="Painel de arquitetura em nuvem escalável da TechNova" width="400" height="250">
+                <<div class="destaques-galeria">
+                    <figure class="card">
+                        <img src="img/4.webp" alt="Painel de arquitetura em nuvem escalável da TechNova" width="400"
+                            height="250">
                         <figcaption><strong>Computação em Nuvem:</strong> Infraestrutura híbrida e multi-cloud de alta
                             disponibilidade.</figcaption>
                     </figure>
 
-                    <figure>
-                        <img src="assets/img/destaque-ia.webp"
-                            alt="Modelo preditivo de Inteligência Artificial em operação" width="400" height="250">
+                    <figure class="card">
+                        <img src="img/3.webp" alt="Modelo preditivo de Inteligência Artificial em operação" width="400"
+                            height="250">
                         <figcaption><strong>Inteligência Artificial:</strong> Modelos preditivos e automação corporativa
                             sob medida.</figcaption>
                     </figure>
 
-                    <figure>
-                        <img src="assets/img/destaque-ciber.webp"
-                            alt="Centro de operações de cibersegurança monitorando tráfego" width="400" height="250">
+                    <figure class="card">
+                        <img src="img/2.webp" alt="Centro de operações de cibersegurança monitorando tráfego"
+                            width="400" height="250">
                         <figcaption><strong>Cibersegurança:</strong> Monitoramento contínuo 24/7 e defesa ativa Zero
                             Trust.</figcaption>
                     </figure>
-                </div>
             </div>
+
         </section>
 
         <!-- Seção 3: Sobre Nós e Grade de Especialistas -->
         <section id="sobre">
             <div class="container">
                 <h2>Sobre a TechNova Solutions</h2>
-                <p>Nascida no ecossistema brasileiro de inovação e atualmente em fase final de aceleração, a
+                <p class="descricao-secao">Nascida no ecossistema brasileiro de inovação e atualmente em fase final de
+                    aceleração, a
                     <strong>TechNova Solutions</strong> surgiu para eliminar a complexidade tecnológica de empresas em
                     crescimento, unindo <em>engenharia de software de ponta</em> e governança rigorosa.
                 </p>
 
                 <div class="pilares-institucionais">
-                    <article>
+                    <article class="card">
                         <h3>Missão</h3>
                         <p>Democratizar o acesso a tecnologias de <strong>nuvem, IA e segurança digital</strong> com
                             soluções ágeis, seguras e orientadas a resultados reais.</p>
                     </article>
 
-                    <article>
+                    <article class="card">
                         <h3>Visão</h3>
                         <p>Ser referência nacional em <em>transformação digital segura</em> e arquitetura inteligente
                             para empresas da América Latina até 2030.</p>
                     </article>
 
-                    <article>
+                    <article class="card">
                         <h3>Valores</h3>
                         <p><strong>Segurança em primeiro lugar</strong>, ética no uso de dados, transparência técnica,
                             inovação contínua e foco no sucesso do cliente.</p>
@@ -100,33 +102,34 @@
 
                 <h3>Nossa Equipe de Especialistas</h3>
                 <div class="grade-especialistas">
-                    <article>
-                        <img src="assets/img/especialista-ana.webp"
-                            alt="Foto de Ana Carolina Mendes, Diretora de Arquitetura Cloud" width="240" height="240">
+                    <article class="card card-equipe">
+                        <img src="img/mulher.png" alt="Foto de Ana Carolina Mendes, Diretora de Arquitetura Cloud"
+                            width="240" height="240">
                         <h4>Ana Carolina Mendes</h4>
-                        <p><strong>Head de Computação em Nuvem</strong></p>
+                        <p class="cargo"><strong>Head de Computação em Nuvem</strong></p>
                         <p>Arquiteta de soluções com 12 anos de experiência em migração crítica, Kubernetes e FinOps
                             corporativo.</p>
                     </article>
 
-                    <article>
-                        <img src="assets/img/especialista-rafael.webp"
-                            alt="Foto de Rafael Oliveira, Líder de Inteligência Artificial" width="240" height="240">
+                    <article class="card card-equipe">
+                        <img src="img/homem.png" alt="Foto de Rafael Oliveira, Líder de Inteligência Artificial"
+                            width="240" height="240">
                         <h4>Rafael Oliveira</h4>
-                        <p><strong>Líder de Inteligência Artificial</strong></p>
+                        <p class="cargo"><strong>Líder de Inteligência Artificial</strong></p>
                         <p>Especialista em Machine Learning, LLMs corporativos e pipelines de dados de alta performance.
                         </p>
                     </article>
 
-                    <article>
-                        <img src="assets/img/especialista-mariana.webp"
-                            alt="Foto de Mariana Costa, Diretora de Cibersegurança" width="240" height="240">
-                        <h4>Mariana Costa</h4>
-                        <p><strong>Diretora de Cibersegurança (CISO)</strong></p>
-                        <p>Consultora certificada em segurança ofensiva, resposta a incidentes e adequação à LGPD.</p>
+                    <article class="card card-equipe">
+                        <img src="img/homem2.png" alt="Foto de Marcos Vinícius Costa, Diretor de Cibersegurança"
+                            width="240" height="240">
+                        <h4>Marcos Vinícius Costa</h4>
+                        <p class="cargo"><strong>Diretor de Cibersegurança (CISO)</strong></p>
+                        <p>Consultor certificado em segurança ofensiva, resposta a incidentes e adequação à LGPD.</p>
                     </article>
                 </div>
             </div>
+
         </section>
 
         <!-- Seção 4: Catálogo de Serviços e Tabela Comparativa de Planos -->
@@ -135,19 +138,31 @@
                 <h2>Catálogo de Serviços</h2>
 
                 <div class="grade-servicos">
-                    <article>
+                    <article class="card card-servico">
+                        <svg class="icone-servico" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z" />
+                        </svg>
                         <h3>Arquitetura &amp; Migração Cloud</h3>
                         <p>Modernização de sistemas legados, orquestração de contêineres e otimização contínua de custos
                             em nuvem pública e híbrida.</p>
                     </article>
 
-                    <article>
+                    <article class="card card-servico">
+                        <svg class="icone-servico" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M9 2v2H7v2H5v2H3v2h2v2H3v2h2v2h2v2h2v2h2v-2h2v2h2v-2h2v-2h2v-2h2v-2h-2v-2h2V8h-2V6h-2V4h-2V2h-2v2h-2V2H9zm0 6h6v8H9V8z" />
+                        </svg>
                         <h3>Engenharia de IA Generativa &amp; Dados</h3>
                         <p>Desenvolvimento de assistentes corporativos inteligentes, análise preditiva e automação de
                             processos de negócio.</p>
                     </article>
 
-                    <article>
+                    <article class="card card-servico">
+                        <svg class="icone-servico" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z" />
+                        </svg>
                         <h3>SOC Gerenciado &amp; Cibersegurança</h3>
                         <p>Testes de intrusão (Pentest), gestão de vulnerabilidades, proteção de endpoints e
                             monitoramento ativo contra ataques.</p>
@@ -155,98 +170,239 @@
                 </div>
 
                 <h3>Planos de Assinatura Corporativa</h3>
-                <table>
-                    <caption>Comparativo de recursos, suporte e SLA entre os planos da TechNova Solutions</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col" rowspan="2">Recursos e Benefícios</th>
-                            <th scope="col" colspan="3">Planos Disponíveis</th>
-                        </tr>
-                        <tr>
-                            <th scope="col">Starter Cloud</th>
-                            <th scope="col">Business AI</th>
-                            <th scope="col">Enterprise Shield</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <th scope="row">Monitoramento de Infraestrutura</th>
-                            <td>Horário Comercial</td>
-                            <td>24/7 Automatizado</td>
-                            <td>24/7 Dedicado (SOC)</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Agentes de IA Integrados</th>
-                            <td>Até 2 fluxos</td>
-                            <td>Até 10 fluxos</td>
-                            <td>Ilimitado</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Auditoria de Cibersegurança e LGPD</th>
-                            <td>Semestral</td>
-                            <td>Trimestral</td>
-                            <td>Mensal + Pentest</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">SLA de Resposta Crítica</th>
-                            <td>Até 4 horas</td>
-                            <td>Até 1 hora</td>
-                            <td>Até 15 minutos</td>
-                        </tr>
-                    </tbody>
-                    <tfoot>
-                        <tr>
-                            <th scope="row">Investimento Mensal</th>
-                            <td>R$ 2.490/mês</td>
-                            <td>R$ 5.890/mês</td>
-                            <td>Sob consulta</td>
-                        </tr>
-                    </tfoot>
-                </table>
+                <div class="tabela-wrapper">
+                    <table>
+                        <caption>Comparativo de recursos, suporte e SLA entre os planos da TechNova Solutions</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" rowspan="2">Recursos e Benefícios</th>
+                                <th scope="col" colspan="3">Planos Disponíveis</th>
+                            </tr>
+                            <tr>
+                                <th scope="col">Starter Cloud</th>
+                                <th scope="col">Business AI</th>
+                                <th scope="col">Enterprise Shield</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Monitoramento de Infraestrutura</th>
+                                <td>Horário Comercial</td>
+                                <td>24/7 Automatizado</td>
+                                <td>24/7 Dedicado + SOC</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modelos de IA &amp; Automação</th>
+                                <td>Até 2 fluxos</td>
+                                <td>Ilimitado (Padrão)</td>
+                                <td>LLMs Customizados</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Auditoria de Segurança e LGPD</th>
+                                <td>Semestral</td>
+                                <td>Trimestral</td>
+                                <td>Contínua + Pentest</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">SLA de Atendimento Crítico</th>
+                                <td>Até 4 horas</td>
+                                <td>Até 1 hora</td>
+                                <td>Até 15 minutos</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <th scope="row">Investimento Mensal</th>
+                                <td>R$ 2.490/mês</td>
+                                <td>R$ 5.890/mês</td>
+                                <td>Sob Consulta</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
             </div>
         </section>
 
-        <!-- Seção 5: Blog e Central de Notícias -->
+        <!-- Seção 5: Blog & Central de Notícias -->
         <section id="blog">
             <div class="container">
                 <h2>Blog &amp; Central de Notícias</h2>
 
                 <div class="blog-filtros">
-                    <form role="search" aria-label="Pesquisar no blog">
-                        <label for="busca-blog">Buscar conteúdo:</label>
-                        <input type="search" id="busca-blog" name="q" placeholder="Pesquisar artigos...">
-                    </form>
-
-                    <nav aria-label="Categorias do Blog">
+                    <input type="search" id="pesquisa-blog" aria-label="Pesquisar artigos"
+                        placeholder="Pesquisar artigos...">
+                    <nav aria-label="Categorias do Blog" class="blog-categorias">
                         <ul>
                             <li><a href="#blog">Todos</a></li>
-                            <li><a href="#blog">Cloud</a></li>
+                            <li><a href="#blog">Cloud &amp; FinOps</a></li>
                             <li><a href="#blog">Inteligência Artificial</a></li>
                             <li><a href="#blog">Cibersegurança</a></li>
                         </ul>
                     </nav>
                 </div>
 
-                <div class="grade-artigos">
-                    <article>
-                        <div class="artigo-capa">
-                            <img src="assets/img/blog-finops.webp"
-                                alt="Gráficos de redução de custos em infraestrutura cloud" width="380" height="220">
+                <div class="grade-blog">
+                    <article class="card card-blog">
+                        <div class="blog-img-container">
+                            <img src="img/blog-cloud.webp" alt="Servidor em nuvem com iluminação azul" width="400"
+                                height="220">
+                            <span class="blog-badge">Cloud &amp; FinOps</span>
                         </div>
-                        <span>Cloud</span>
-                        <p>Publicado em <time datetime="2026-11-10">10 de novembro de 2026</time> por <strong>Ana
-                                Carolina Mendes</strong></p>
-                        <h3>Como reduzir até 35% dos custos em nuvem aplicando práticas de FinOps</h3>
-                        <p>Descubra como dimensionar instâncias corretamente e eliminar desperdícios sem comprometer a
-                            disponibilidade da aplicação.</p>
-                        <a href="#blog">Ler artigo completo</a>
+                        <div class="blog-conteudo">
+                            <p class="blog-meta">
+                                <time datetime="2026-11-18">18 de Novembro de 2026</time> &bull; Por Ana Carolina Mendes
+                            </p>
+                            <h3>Como reduzir em 35% os custos na nuvem sem perder performance</h3>
+                            <p>Estratégias práticas de dimensionamento automático e governança financeira para ambientes
+                                multi-cloud.</p>
+                            <a href="#blog" class="link-artigo">Ler artigo completo &rarr;</a>
+                        </div>
                     </article>
 
-                    <article>
-                        <div class="artigo-capa">
-                            <img src="assets/img/blog-ia-corporativa.webp"
-                                alt="Fluxo de dados seguro para modelos de IA generativa" width="380" height="220">
+                    <article class="card card-blog">
+                        <div class="blog-img-container">
+                            <img src="img/blog-ia.webp" alt="Código de inteligência artificial na tela" width="400"
+                                height="220">
+                            <span class="blog-badge">Inteligência Artificial</span>
                         </div>
-                        <span>Inteligência Artificial</span>
-                        <p>Publicado em <time datetime="2026-11-18">18 de novembro de 2026</time> por <strong>Rafael
-                                Oliveira</strong></p>
+                        <div class="blog-conteudo">
+                            <p class="blog-meta">
+                                <time datetime="2026-11-24">24 de Novembro de 2026</time> &bull; Por Rafael Oliveira
+                            </p>
+                            <h3>IA Generativa na prática: casos reais de automação segura</h3>
+                            <p>Descubra como integrar modelos de linguagem aos dados internos da empresa protegendo
+                                informações sensíveis.</p>
+                            <a href="#blog" class="link-artigo">Ler artigo completo &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="card card-blog">
+                        <div class="blog-img-container">
+                            <img src="img/blog-ciber.webp" alt="Monitoramento de segurança digital em tela escura"
+                                width="400" height="220">
+                            <span class="blog-badge">Cibersegurança</span>
+                        </div>
+                        <div class="blog-conteudo">
+                            <p class="blog-meta">
+                                <time datetime="2026-11-30">30 de Novembro de 2026</time> &bull; Por Mariana Costa
+                            </p>
+                            <h3>Arquitetura Zero Trust: por que sua empresa precisa adotar agora</h3>
+                            <p>Entenda como blindar acessos remotos e APIs críticas contra ataques de ransomware e
+                                engenharia social.</p>
+                            <a href="#blog" class="link-artigo">Ler artigo completo &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 6: Contato & Localização -->
+        <section id="contato">
+            <div class="container">
+                <h2>Contato &amp; Localização</h2>
+
+                <div class="contato-layout">
+                    <form action="#" method="post" class="form-contato">
+                        <fieldset>
+                            <legend>Solicite um Diagnóstico Tecnológico</legend>
+
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+
+                            <label for="email">E-mail Institucional</label>
+                            <input type="email" id="email" name="email" required placeholder="seu.nome@empresa.com.br">
+
+                            <label for="telefone">Telefone / WhatsApp</label>
+                            <input type="tel" id="telefone" name="telefone" required placeholder="(11) 99999-9999">
+
+                            <label for="assunto">Assunto do Atendimento</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="">Selecione uma área...</option>
+                                <option value="cloud">Computação em Nuvem</option>
+                                <option value="ia">Inteligência Artificial</option>
+                                <option value="ciber">Cibersegurança</option>
+                                <option value="outro">Outros Assuntos</option>
+                            </select>
+
+                            <label for="mensagem">Mensagem Detalhada</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required
+                                placeholder="Descreva brevemente o desafio ou projeto da sua empresa..."></textarea>
+
+                            <div class="checkbox-grupo">
+                                <input type="checkbox" id="aceite" name="aceite" required>
+                                <label for="aceite">Concordo com a Política de Privacidade e o tratamento de dados
+                                    conforme a LGPD.</label>
+                            </div>
+
+                            <button type="submit" class="btn-cta">Enviar</button>
+                        </fieldset>
+                    </form>
+
+                    <aside class="contato-aside">
+                        <h3>Onde Estamos</h3>
+                        <address>
+                            <strong>TechNova Solutions Ltda.</strong><br>
+                            Av. Paulista, 1578 &ndash; 14º Andar, Bela Vista<br>
+                            São Paulo &ndash; SP, CEP 01310-200<br>
+                            <strong>Telefone:</strong> <a href="tel:+551130004000">(11) 3000-4000</a><br>
+                            <strong>E-mail:</strong> <a
+                                href="mailto:contato@technovasolutions.com.br">contato@technovasolutions.com.br</a>
+                        </address>
+
+                        <div class="mapa-container">
+                            <img src="img/gps.png"
+                                alt="Mapa de localização da TechNova Solutions na Avenida Paulista, 1578, São Paulo"
+                                width="400" height="250">
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Seção 7: Rodapé -->
+    <footer>
+        <div class="container footer-conteudo">
+            <div>
+                <p>&copy; 2026 TechNova Solutions. Todos os direitos reservados.</p>
+                <a href="#topo" class="voltar-topo">&uarr; Voltar ao Topo</a>
+            </div>
+
+            <nav aria-label="Links Úteis do Rodapé">
+                <ul class="footer-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="redes-sociais">
+                <a href="#topo" aria-label="LinkedIn da TechNova">
+                    <div class="redes-sociais">
+                        <a href="#topo" aria-label="LinkedIn da TechNova">
+                            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                            </svg>
+                        </a>
+                        <a href="#topo" aria-label="GitHub da TechNova">
+                            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                            </svg>
+                        </a>
+                        <a href="#topo" aria-label="Instagram da TechNova">
+                            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+                            </svg>
+                        </a>
+                    </div>
+            </div>
+    </footer>
+
+</body>
+
+</html>
